@@ -1,3 +1,21 @@
+
 spring:
   application:
     name: market-data-engine
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/market_data_engine
+    username: mayanksachan
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
