@@ -1,0 +1,16 @@
+# Node dependencies
+node_modules/
+
+# Downloaded market data
+data/
+
+# Test downloads
+test-download/
+test-download-complete/
+weekend-test/
+recent-test/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
