@@ -19,3 +19,9 @@ spring:
 
 server:
   port: 8080
+
+market-data:
+  importer:
+    directory: ./dukascopy-downloader/data
+    batch-size: 1000
+    manifest: ./dukascopy-downloader/data/download-manifest.json
